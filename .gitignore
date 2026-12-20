@@ -1,0 +1,10 @@
+build/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+.vs/
+.vscode/
